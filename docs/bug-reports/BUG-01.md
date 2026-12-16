@@ -65,6 +65,14 @@ Las capturas se presentan en orden cronológico. Primero el intento fallido (P8-
 - **P8-30: El asistente envió un superusuario vacío.** Network, vista Preview: `superuser: {username: ["This field may not be blank."], password: ["This field may not be blank."]}`. Confirma que se envió un superusuario sin datos porque el asistente se saltó el paso "Crear super administrador".
 - **P8-31: Segundo intento completado (solución temporal).** Asistente "Importar centro educativo - 2 de 4": estado "Completada", el centro "EduAula Rural - Escuela Piloto" se cargó correctamente.
 
+### Capturas
+
+![P8-24](../evidence/P8-24-asistente-b-error-algo-ha-fallado.jpg)
+
+![P8-30](../evidence/P8-30-devtools-superusuario-vacio-400.jpg)
+
+![P8-31](../evidence/P8-31-asistente-b-importacion-completada.jpg)
+
 ## Detalle técnico observado en el registro
 
 - La importación falla porque la instancia B no logra conectarse a la instancia A en `http://172.21.0.2:8080/api/public/v1/facility/` (error de socket).

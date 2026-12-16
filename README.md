@@ -120,6 +120,17 @@ JOIN kolibriauth_facilityuser u ON u.id = a.user_id;
 - Dockerized test environments with multiple devices
 - Test documentation in Confluence
 
+## Selected evidence
+
+A selection of the screenshots is included in `docs/evidence/` (the full set stays with the tester).
+
+| Evidence | What it shows |
+|---|---|
+| ![P8-24](docs/evidence/P8-24-asistente-b-error-algo-ha-fallado.jpg) | BUG-01: generic error in the setup wizard on device B |
+| ![P8-30](docs/evidence/P8-30-devtools-superusuario-vacio-400.jpg) | BUG-01: the wizard sent an empty superuser (HTTP 400) |
+| ![P8-106](docs/evidence/P8-106-estudiante-url-coach-bloqueada.jpg) | A learner opening `/coach/` is blocked |
+| ![P8-128](docs/evidence/P8-128-bd-intentos-por-usuario.jpg) | Database check: attempts per user (`correct`, `hinted`, `complete`) |
+
 ## Documentation
 
 - Full test cases, bug report and observations: see `docs/`
